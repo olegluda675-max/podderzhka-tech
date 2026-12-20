@@ -65,9 +65,9 @@ function validateBrief(data){
   if(data.inn.length===12) return "Форма принимает ИНН юридического лица из 10 цифр. Сведения индивидуального предпринимателя не принимаются.";
   if(!innOk(data.inn)) return "Проверьте ИНН юридического лица: нужны 10 цифр и корректное контрольное число.";
   if(!ogrnOk(data.ogrn)) return "Проверьте ОГРН: нужны 13 цифр и корректное контрольное число.";
-  if(data.goal.length<20) return "Опишите цель проекта организации не короче 20 знаков.";
   const blob=[data.orgName,data.region,data.goal].join(" ");
   if(looksLikePersonal(blob)) return "Уберите из формы персональные данные: ФИО, телефоны, адреса электронной почты и паспортные сведения.";
+  if(data.goal.length<20) return "Опишите цель проекта организации не короче 20 знаков.";
   if(!data.confirm) return "Подтвердите, что в форме нет персональных данных физических лиц.";
   return "";
 }
@@ -183,7 +183,11 @@ function setupBrief(){
     const data=collectBrief();
     const error=validateBrief(data);
     $("brief-error").textContent=error;
-    if(error) return;
+    if(error){
+      currentText="";
+      $("brief-sheet").innerHTML='<p class="kicker">Черновик для печати</p><h3>Бриф ещё не сформирован</h3><p class="empty-brief">Исправьте корпоративные поля слева. Предыдущий черновик скрыт, пока форма не пройдёт проверку.</p>';
+      return;
+    }
     renderBrief(data);
     $("brief-sheet").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
   });
