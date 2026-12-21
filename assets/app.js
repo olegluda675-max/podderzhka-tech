@@ -1,18 +1,204 @@
-
-'use strict';
 const CARDS=[{"id":"bio-development","region":"federal","goals":["research"],"kind":"grant","area":"Россия","category":"Биоэкономика","title":"Развитие-Био","description":"Разработка и проверка технологии. Первая очередь 2026 года предусматривала до 30 млн ₽ при софинансировании от 30%; работы на 12 или 18 месяцев.","state":"Первая очередь 2026 завершена","eligibility":"Технологический проект должен соответствовать теме и требованиям конкретного конкурса Фонда содействия инновациям.","docs":["Описание технологии, стадия разработки и подтверждённые результаты.","Права на разработку, команда, бюджет и источники софинансирования."],"caution":"Приём первой очереди завершён 13 июля 2026 года. Новый приём не подтверждён. Условия завершённого конкурса нельзя переносить на следующий; полный комплект и действующую документацию необходимо повторно проверить у ФСИ.","sources":[["Параметры завершённого конкурса: ОЭЗ «Технополис Москва»","https://technomoscow.ru/uslugi/infrastruktura-i-servisy/razvitie-bio/"],["Оператор конкурса: ФСИ","https://fasie.ru/press/fund/razvitie-bio/"]],"steps":["Проверить соответствие технологии направлению биоэкономики.","Определить технический результат и доказательства его достижения.","Подготовить бюджет и подтверждение ресурсов.","После объявления новой очереди заново сверить условия и формы."],"decision":"Фонд содействия инновациям по правилам конкурсного отбора."},{"id":"bio-production","region":"federal","goals":["growth"],"kind":"grant","area":"Россия","category":"Биоэкономика","title":"Коммерциализация-Био","description":"Создание, расширение или модернизация производства на основе готовой разработки. В первой очереди 2026 года: до 40 млн ₽; внебюджетное софинансирование: от 50% суммы гранта, для МТК: от 30%.","state":"Первая очередь 2026 завершена","eligibility":"Юридические лица категории микро- или малого предприятия. Среднее предприятие не считается автоматически подходящим.","docs":["Производственный план, права на разработку и подтверждение спроса.","Бюджет, сведения о площадке и собственных средствах."],"caution":"Приём первой очереди завершён 8 июня 2026 года в 10:00 МСК. Новый приём не подтверждён. Будущие условия, формы и обязательные приложения нужно сверять заново.","sources":[["Условия и завершение первой очереди: ГАУ «ЦИК СО»","https://isamara.ru/kalendar-meropriyatiy/konkurs_-kommertsializatsiya-bio-_-kommertsializatsiya-bio-2026_-ochered_1/"],["Категория получателей: «Мой бизнес» Вологодской области","https://mb35.ru/novosti/konkurs-kommertsializatsiya-bio/"],["Оператор конкурса: ФСИ","https://fasie.ru/press/fund/komm-bio/"]],"steps":["Проверить категорию заявителя и готовность разработки.","Собрать доказательства спроса и план производства.","Рассчитать собственное финансирование и потребность в поддержке.","При новом конкурсе проверить правила и подать через систему ФСИ."],"decision":"Фонд содействия инновациям. Подготовка проекта не означает одобрения."},{"id":"rnf-partnership","region":"federal","goals":["research"],"kind":"service","area":"Россия","category":"Наука и внедрение","title":"Научно-технологическое партнёрство","description":"Научно-технологическая кооперация для решения задач предприятия. Пример: завершённый отбор РНФ № 3116 технологических предложений для нацпроекта «Технологическое обеспечение биоэкономики».","state":"Отбор № 3116 завершён","eligibility":"Требования к заказчику и партнёру определяются документацией конкретного отбора. Это не универсальный грант для любого МСП.","docs":["Технологическая проблема и измеримый ожидаемый результат.","План внедрения, ресурсы предприятия и возможная научная кооперация."],"caution":"По отбору № 3116 приём завершился 14 сентября 2026 года в 17:00 МСК; на сайте РНФ указан статус «Конкурс завершён» и дата итогов 30 октября 2026 года. Отбор предложения не равен получению гранта. Для нового обращения требуется отдельный действующий конкурс.","sources":[["Статус и сроки отбора № 3116: РНФ","https://rscf.ru/contests/"],["Документация № 3116 (доступность требует проверки)","https://rscf.ru/upload/iblock/cda/ld23uz4mh069f2hxon0my1yozdwbthm0.pdf"]],"steps":["Описать задачу, для которой требуется научное решение.","Проверить результаты, сроки внедрения и участие предприятия.","Подобрать научную компетенцию.","Для будущего обращения проверить конкретный действующий отбор."],"decision":"Российский научный фонд в рамках отдельной процедуры."},{"id":"moscow-guarantee","region":"moscow","goals":["finance","growth"],"kind":"loan","area":"Москва","category":"Обеспечение кредита","title":"Поручительство для МСП","description":"Если проекту недостаёт залога: поручительство Московского гарантийного фонда до 100 млн ₽ и до 70% кредита.","state":"Условия опубликованы оператором","eligibility":"МСП, соответствующее требованиям Фонда и банка-партнёра. Комиссия зависит от условий и вида деятельности.","docs":["Пакет на кредит по перечню банка.","Сведения о проекте, финансовом состоянии и имеющемся обеспечении."],"caution":"Поручительство не заменяет кредитный анализ и не освобождает от возврата кредита. Размер, комиссия, наличие лимита и доступность подтверждаются до договора.","sources":[["Поручительство по кредиту: Московский гарантийный фонд","https://www.fskmb.ru/sureties/credit/"]],"steps":["Обратиться в банк-партнёр с целью кредита и расчётами проекта.","Получить оценку кредита и достаточности обеспечения.","Согласовать передачу заявки на поручительство.","Сопоставить полную стоимость и обязательства до подписания."],"decision":"Банк решает вопрос кредита, Фонд рассматривает поручительство."},{"id":"moscow-interest","region":"moscow","goals":["growth","finance"],"kind":"subsidy","area":"Москва","category":"Компенсация процентов","title":"Промышленный инвестиционный кредит","description":"Московский Фонд поддержки промышленности и предпринимательства предусматривает компенсацию процентов в размере 50% ключевой ставки на срок до пяти лет.","state":"Условия опубликованы оператором","eligibility":"Налоговая регистрация и производство в Москве; деятельность от 12 месяцев, ОКВЭД 10-32 и другие условия программы, включая численность сотрудников.","docs":["Инвестиционный проект и кредитный договор.","Документы о регистрации, производстве, деятельности и соответствии требованиям."],"caution":"Для высокотехнологичных предприятий указан порог от 10 сотрудников, для остальных: от 30. Предельная ставка кредита до компенсации: ключевая ставка ЦБ РФ плюс 3 процентных пункта. Сроки отбора, доступность поддержки и полный состав требований проверяются у Фонда.","sources":[["Компенсация процентов: МФППиП","https://mfppp.ru/compensation/promyshlennye-predpriyatiya/"]],"steps":["Проверить производственную площадку и критерии заявителя.","Сопоставить цель и условия кредита с программой.","Подготовить проект и комплект по перечню Фонда.","До расчёта эффекта подтвердить возможность и базу компенсации."],"decision":"Московский Фонд поддержки промышленности и предпринимательства."},{"id":"moscow-leasing","region":"moscow","goals":["growth","finance"],"kind":"subsidy","area":"Москва","category":"Оборудование","title":"Частичная компенсация лизинговых платежей","description":"Компенсация части лизинговых платежей для подходящих производственных проектов Москвы. На странице Фонда указан срок поддержки 3 года и лимит до 300 млн ₽ на юридическое лицо; размер зависит от условий программы и договора.","state":"Условия Фонда; редакция НПА требует сверки","eligibility":"Московские предприятия обрабатывающих, высокотехнологичных и наукоёмких отраслей с деятельностью от 12 месяцев и выполнением прочих условий.","docs":["Договор лизинга с переходом собственности.","Документы предприятия и оборудования по перечню оператора."],"caution":"Договор должен предусматривать переход собственности; валюта обязательств: рубли, лизинговый платёж: от 50 тыс. ₽. Сроки отбора, применимый лимит и действующую редакцию правил нужно подтвердить у Фонда. Указанное в приложенном НПА разделение лимитов по происхождению оборудования относится к редакции 9 октября 2025 года.","sources":[["Опубликованные условия компенсации лизинга: МФППиП","https://mfppp.ru/compensation/leasing/"],["Постановление № 1820-ПП, приложение 4, редакция 09.10.2025","https://mfppp.ru/upload/iblock/579/8gp47pj08eb8zqytv1xf9g1bxxou2alb.pdf"]],"steps":["Проверить отрасль, регистрацию и стаж деятельности.","Сверить оборудование и договор с условиями программы.","Рассчитать эффект без компенсации и при её предоставлении.","Уточнить у Фонда комплект, возможность обращения и обязательства."],"decision":"Московский Фонд поддержки промышленности и предпринимательства."},{"id":"umbrella","region":"federal","goals":["finance","growth"],"kind":"loan","area":"Россия","category":"МСП","title":"Зонтичное поручительство","description":"Механизм Корпорации МСП помогает при недостатке обеспечения: покрытие до 50% кредита, без платы за поручительство для предпринимателя.","state":"Условия опубликованы оператором","eligibility":"МСП, соответствующее условиям программы и кредитным требованиям. Есть ограничения по деятельности и финансовому состоянию.","docs":["Кредитный пакет по требованиям банка.","Сведения о цели кредита, денежных потоках и обеспечении."],"caution":"Поручительство встроено в кредитный процесс банка; отдельный пакет в Корпорацию не требуется. Основной ОКВЭД 47 исключён из общей программы; для специальных программ оператор предусматривает исключения. Наличие лимита и применимость подтверждает банк.","sources":[["Зонтичные поручительства: Корпорация МСП","https://www.corpmsp.ru/to-business/obespechenie-kreditov-zaymov/zontichnye-poruchitelstva/"]],"steps":["Проверить запись в реестре МСП.","Уточнить в банке участие и применимость механизма.","Подать обычный кредитный пакет.","Сравнить полную стоимость, график и обязательства."],"decision":"Банк по кредитной заявке и правилам гарантийного механизма."},{"id":"regional-selection","region":"regional","goals":["finance","growth","location"],"kind":"service","area":"Регионы России","category":"Индивидуальный подбор","title":"Поддержка в вашем регионе","description":"Микрозаймы, поручительства, промышленное финансирование, лизинг, имущественная поддержка и услуги «Мой бизнес». Состав мер зависит от территории.","state":"Индивидуальный подбор, не отдельная программа","eligibility":"Регистрация заявителя, фактическая площадка, отрасль, категория МСП и цель проекта рассматриваются вместе.","docs":["Регион регистрации и размещения проекта, ИНН и категория бизнеса.","Цель, бюджет, стадия проекта и потребность в финансировании."],"caution":"Это маршрут поиска, а не отдельная мера с единой ставкой или суммой. Доступность конкретного регионального отбора проверяется отдельно по официальному объявлению.","sources":[["Цифровая платформа МСП.РФ: информация Корпорации МСП","https://corpmsp.ru/to-business/msp-rf/"],["Портал предоставления мер финансовой государственной поддержки","https://promote.budget.gov.ru/"]],"steps":["Определить территорию проекта и вид расходов.","Подобрать профильного оператора на официальном ресурсе.","Проверить правила, сроки, ограничения совмещения и софинансирование.","Составить региональный список с альтернативами и перечнем документов."],"decision":"Уполномоченный региональный оператор; для кредита также банк."},{"id":"regional-guarantee","region":"regional","goals":["finance","growth"],"kind":"loan","area":"Региональный пример","category":"Московская область","title":"Областной гарантийный маршрут","description":"Московский областной гарантийный фонд: пример того, как регион помогает покрыть недостаток залога при банковском финансировании.","state":"Региональный механизм; условия уточняются","eligibility":"Заявитель должен соответствовать правилам Московского областного гарантийного фонда и банка.","docs":["Кредитный пакет и данные о залоге.","Документы по актуальному регламенту Фонда."],"caution":"Это пример механизма Московской области, не единые условия для всех регионов. Действующий регламент, доступность поручительства и соответствие заявителя подтверждаются у Фонда и банка.","sources":[["Порядок обращения: Московский областной гарантийный фонд","https://www.mosreg-garant.ru/ru/entrepreneurs/get-a-fund-guarantee/"],["Регламенты Фонда (проверять дату нужного документа)","https://www.mosreg-garant.ru/ru/docs/"]],"steps":["Банк оценивает кредит и выявляет нехватку обеспечения.","Согласованная заявка передаётся Фонду по установленному маршруту.","Фонд рассматривает полный комплект.","При одобрении стороны оформляют договор; условия проверяет заявитель."],"decision":"Банк и Московский областной гарантийный фонд."},{"id":"regional-industrial","region":"regional","goals":["growth","location"],"kind":"infrastructure","area":"Регионы России","category":"Промышленный проект","title":"Фонд развития промышленности и площадка","description":"Для инвестиционного проекта проверяются подходящая программа ФРП, региональное участие, софинансирование и условия размещения производства.","state":"Маршрут подготовки, не отдельная программа","eligibility":"Соответствие отрасли, технологии, расходов и заявителя определяется программой. Для ОЭЗ и индустриального парка отдельно проверяются профиль и инфраструктура.","docs":["Паспорт проекта, производственная схема и финансовая модель.","Площадка, мощности, бюджет и источники собственных средств."],"caution":"ФРП не работает с посредниками и не гарантирует одобрение через сторонние сервисы. Заявитель обращается к оператору самостоятельно. Условия конкретной программы, площадки или ОЭЗ и актуальный приём проверяются отдельно.","sources":[["Общая схема рассмотрения ФРП: изменена 22.07.2025","https://spravka.frprf.ru/scheme"],["Официальный сайт ФРП: предупреждение о посредниках","https://www.frprf.ru/"]],"steps":["Проверить программу и регионального оператора.","Сопоставить расходы и долю собственных средств.","Оценить площадку, инфраструктуру и обязательства без льгот и с ними.","Подать материалы самостоятельно через официальный канал оператора."],"decision":"Соответствующий фонд, орган власти или оператор площадки по своей процедуре."}];
-const BIO_LINKS=[["О национальном проекте", "https://национальныепроекты.рф/new-projects/bioekonomika/"], ["Результаты первых конкурсов", "https://национальныепроекты.рф/news/po-itogam-konkursov-v-oblasti-bioekonomiki-18-kompaniy-poluchat-podderzhku/"]];
+
+const TRACKS={
+  navigation:{title:"Навигация по мерам поддержки",result:"Сопоставить задачу организации с возможными маршрутами и официальными источниками."},
+  diagnostics:{title:"Диагностика готовности проекта",result:"Определить подтверждённые сведения, пробелы в материалах и следующий подготовительный шаг."},
+  dossier:{title:"Подготовка информационного досье",result:"Собрать паспорт проекта организации и перечень подтверждений без персональных данных сотрудников."},
+  consulting:{title:"Методическое сопровождение",result:"Согласовать объём консультационной работы по подготовке проекта."}
+};
 const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const links=items=>items.map(([name,url])=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">${esc(name)}<svg class="link-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><path d="M6 3H3v10h10v-3M8 2h6v6M14 2 7 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`).join('');
-$('bio-links').innerHTML=links(BIO_LINKS);
-let chosen='';
-function render(){chosen='';const r=$('region').value,g=$('goal').value,k=$('kind').value;const visible=CARDS.filter(c=>(r==='all'||c.region===r||c.region==='federal'||(c.region==='regional'&&c.id!=='regional-guarantee'))&&(g==='all'||c.goals.includes(g))&&(k==='all'||c.kind===k));$('count').textContent=visible.length?`Подобрано маршрутов: ${visible.length}. Источники и условия указаны в карточках.`:'В этой подборке нет точного совпадения. Измените фильтры или начните с регионального подбора ниже.';$('cards').innerHTML=visible.map(c=>`<article class="card"><p class="meta">${esc(c.area)} · ${esc(c.category)}</p><h3>${esc(c.title)}</h3><p>${esc(c.description)}</p>${c.state?`<p class="state">${esc(c.state)}</p>`:""}<details><summary>Кому подходит и что подготовить</summary><p>${esc(c.eligibility)}</p><ul>${c.docs.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p>${esc(c.caution)}</p></details><div class="source">${links(c.sources)}</div><button class="button" type="button" data-route="${esc(c.id)}">Ваши следующие шаги <svg class="link-icon icon-right" aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><path d="M8 2v12m-5-5 5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></article>`).join('');$('selected-route').hidden=true;}
-['region','goal','kind'].forEach(id=>$(id).addEventListener('change',render));
-$('cards').addEventListener('click',event=>{const button=event.target.closest('[data-route]');if(!button)return;const c=CARDS.find(x=>x.id===button.dataset.route);chosen=c.title;$('selected-title').textContent=c.title;$('selected-body').innerHTML=`<div class="route-grid"><div><h4>Действия заявителя</h4><ol>${c.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div><div><h4>Кто принимает решение</h4><p>${esc(c.decision)}</p><div class="source">${links(c.sources)}</div></div></div>`;$('selected-route').hidden=false;$('selected-title').focus({preventScroll:true});$('selected-route').scrollIntoView({block:'start'});});
-$('print-route').addEventListener('click',()=>window.print());
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const digits=s=>String(s||"").replace(/\D/g,"");
+const PII_RE=/(?:[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}|\+?\d[\d\s\-()]{8,}\d|паспорт|снилс|телефон|e-?mail|фио|дата рождения)/i;
 
+function innOk(inn){
+  if(!/^\d{10}$/.test(inn)) return false;
+  const c=[2,4,10,3,5,9,4,6,8];
+  const sum=c.reduce((a,k,i)=>a+k*Number(inn[i]),0);
+  return (sum%11)%10===Number(inn[9]);
+}
+function ogrnOk(ogrn){
+  if(!/^\d{13}$/.test(ogrn)) return false;
+  return Number((BigInt(ogrn.slice(0,12))%11n)%10n)===Number(ogrn[12]);
+}
+function looksLikePersonal(text){
+  return PII_RE.test(text);
+}
 
-render();
-document.documentElement.classList.add('support-catalogue-ready');
+function renderCatalogue(){
+  const region=$("region"), goal=$("goal"), kind=$("kind"), cards=$("cards"), count=$("count");
+  if(!region||!cards) return;
+  const r=region.value,g=goal.value,k=kind.value;
+  const visible=CARDS.filter(c=>(r==="all"||c.region===r||c.region==="federal"||(c.region==="regional"&&c.id!=="regional-guarantee"))&&(g==="all"||c.goals.includes(g))&&(k==="all"||c.kind===k));
+  count.textContent=visible.length?`Подобрано маршрутов: ${visible.length}. Источники и условия указаны в карточках.`:"В этой подборке нет точного совпадения. Измените фильтры или начните с регионального маршрута.";
+  cards.innerHTML=visible.map(c=>`<article class="card"><p class="meta">${esc(c.area)} · ${esc(c.category)}</p><h3>${esc(c.title)}</h3><p>${esc(c.description)}</p>${c.state?`<p class="state">${esc(c.state)}</p>`:""}<details><summary>Кому подходит и что подготовить</summary><p>${esc(c.eligibility)}</p><ul>${c.docs.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p>${esc(c.caution)}</p></details><div class="source">${c.sources.map(([name,url])=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)}</a>`).join("")}</div><button class="button" type="button" data-route="${esc(c.id)}">Следующие шаги</button></article>`).join("");
+  $("selected-route").hidden=true;
+}
 
+function showRoute(id){
+  const c=CARDS.find(x=>x.id===id); if(!c) return;
+  $("selected-title").textContent=c.title;
+  $("selected-body").innerHTML=`<p><b>Действия заявителя</b></p><ol>${c.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p><b>Кто принимает решение.</b> ${esc(c.decision)}</p><div class="source">${c.sources.map(([name,url])=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)}</a>`).join("")}</div>`;
+  $("selected-route").hidden=false;
+  $("selected-title").focus({preventScroll:true});
+  $("selected-route").scrollIntoView({block:"start"});
+}
+
+function collectBrief(){
+  const track=(document.querySelector('input[name="track"]:checked')||{}).value;
+  const license=(document.querySelector('input[name="license"]:checked')||{}).value==="yes";
+  return {
+    track, license,
+    orgName:$("org-name").value.trim(),
+    region:$("org-region").value.trim(),
+    inn:digits($("org-inn").value),
+    ogrn:digits($("org-ogrn").value),
+    goal:$("org-goal").value.trim(),
+    confirm:$("org-confirm").checked
+  };
+}
+
+function validateBrief(data){
+  if(!data.track||!TRACKS[data.track]) return "Выберите трек работы.";
+  if(data.orgName.length<3) return "Укажите полное наименование юридического лица.";
+  if(data.region.length<2) return "Укажите регион реализации проекта.";
+  if(data.inn.length===12) return "Форма принимает ИНН юридического лица из 10 цифр. Сведения индивидуального предпринимателя не принимаются.";
+  if(!innOk(data.inn)) return "Проверьте ИНН юридического лица: нужны 10 цифр и корректное контрольное число.";
+  if(!ogrnOk(data.ogrn)) return "Проверьте ОГРН: нужны 13 цифр и корректное контрольное число.";
+  const blob=[data.orgName,data.region,data.goal].join(" ");
+  if(looksLikePersonal(blob)) return "Уберите из формы персональные данные: ФИО, телефоны, адреса электронной почты и паспортные сведения.";
+  if(data.goal.length<20) return "Опишите цель проекта организации не короче 20 знаков.";
+  if(!data.confirm) return "Подтвердите, что в форме нет персональных данных физических лиц.";
+  return "";
+}
+
+function licenseDraft(data){
+  return [
+    "ПРОЕКТ КОРОТКОГО ЛИЦЕНЗИОННОГО ДОГОВОРА",
+    "на использование материалов «Поддержка.Tech»",
+    "",
+    "Лицензиар: Олег Михайлович Омельченко, автор и правообладатель материалов «Поддержка.Tech», депонированных в РЦИС.",
+    `Лицензиат: ${data.orgName}, ИНН ${data.inn}, ОГРН ${data.ogrn}, регион проекта: ${data.region}.`,
+    "",
+    "1. Предмет. Лицензиар предоставляет Лицензиату простую (неисключительную) лицензию на коммерческое использование методических материалов, шаблонов и описания маршрутов «Поддержка.Tech» для внутренних задач Лицензиата.",
+    "2. Права. Исключительные права на разработку сохраняются за Лицензиаром. Лицензиат не вправе выдавать материалы за официальный документ государственного органа или гарантировать одобрение гранта, субсидии либо иного финансирования.",
+    "3. Границы услуги. Материалы носят методический и навигационный характер и не подменяют решения фондов, банков и органов власти.",
+    "4. Данные. Стороны не передают персональные данные физических лиц в рамках настоящего проекта договора. Реквизиты указываются только в отношении юридического лица.",
+    "5. Статус текста. Настоящий текст сформирован в браузере как черновик для согласования и не является подписанным договором.",
+    "",
+    `Цель проекта Лицензиата: ${data.goal}`
+  ].join("\n");
+}
+
+function briefText(data){
+  const track=TRACKS[data.track];
+  const lines=[
+    "КОРПОРАТИВНЫЙ БРИФ «ПОДДЕРЖКА.TECH»",
+    "Документ сформирован в браузере. Персональные данные не запрашивались и на сервер не передавались.",
+    "",
+    `Трек: ${track.title}`,
+    `Ожидаемый результат трека: ${track.result}`,
+    `Наименование юридического лица: ${data.orgName}`,
+    `ИНН: ${data.inn}`,
+    `ОГРН: ${data.ogrn}`,
+    `Регион проекта: ${data.region}`,
+    `Цель проекта: ${data.goal}`,
+    `Коммерческий доступ по короткому лицензионному договору: ${data.license?"да":"нет"}`,
+    "",
+    "Правовые границы: «Поддержка.Tech» — личная разработка О. М. Омельченко, депонированная в РЦИС. Сервис оказывает методическую и навигационную поддержку, не подменяет государственные органы и не гарантирует одобрение гранта или субсидии."
+  ];
+  if(data.license){lines.push("", licenseDraft(data));}
+  return lines.join("\n");
+}
+
+let currentText="";
+
+function renderBrief(data){
+  const track=TRACKS[data.track];
+  currentText=briefText(data);
+  const sheet=$("brief-sheet");
+  sheet.innerHTML=`
+    <p class="kicker">Черновик для печати</p>
+    <h3>Корпоративный бриф</h3>
+    <p class="fine">Сформирован только в этом браузере. Автоматическая отправка на сервер не выполняется.</p>
+    <dl class="brief-meta">
+      <dt>Трек</dt><dd>${esc(track.title)}</dd>
+      <dt>Организация</dt><dd>${esc(data.orgName)}</dd>
+      <dt>ИНН</dt><dd>${esc(data.inn)}</dd>
+      <dt>ОГРН</dt><dd>${esc(data.ogrn)}</dd>
+      <dt>Регион</dt><dd>${esc(data.region)}</dd>
+      <dt>Цель проекта</dt><dd>${esc(data.goal)}</dd>
+      <dt>Лицензия</dt><dd>${data.license?"Нужен короткий лицензионный договор":"Не запрашивается"}</dd>
+    </dl>
+    <p>${esc(track.result)}</p>
+    <p class="fine">«Поддержка.Tech» — личная разработка О. М. Омельченко. Сервис не подменяет государственные органы и не гарантирует одобрение гранта или субсидии.</p>
+    ${data.license?`<pre class="license-draft">${esc(licenseDraft(data))}</pre>`:""}
+    <div class="brief-actions no-print">
+      <button class="button primary" type="button" id="brief-print">Распечатать / Сохранить в PDF</button>
+      <button class="button" type="button" id="brief-copy">Скопировать текст заявки</button>
+      <a class="button" id="brief-mail" href="#">Открыть письмо</a>
+    </div>
+    <p class="fine" id="brief-status" role="status"></p>`;
+  $("brief-print").addEventListener("click",()=>{document.body.classList.add("print-brief");window.print();});
+  $("brief-copy").addEventListener("click",async()=>{
+    try{await navigator.clipboard.writeText(currentText);$("brief-status").textContent="Текст заявки скопирован.";}
+    catch(e){$("brief-status").textContent="Не удалось скопировать автоматически. Выделите текст брифа вручную.";}
+  });
+  const mail=$("brief-mail");
+  const subject=encodeURIComponent("Корпоративный бриф Поддержка.Tech: "+data.orgName);
+  const body=encodeURIComponent(currentText.slice(0,1800));
+  mail.href=`mailto:omosfpp@outlook.com?subject=${subject}&body=${body}`;
+}
+
+function setupNav(){
+  const header=document.querySelector(".site-header");
+  const toggle=document.querySelector(".menu-toggle");
+  const nav=$("site-nav");
+  if(!toggle||!header||!nav) return;
+  toggle.addEventListener("click",()=>{
+    const open=toggle.getAttribute("aria-expanded")!=="true";
+    toggle.setAttribute("aria-expanded",String(open));
+    header.classList.toggle("nav-open",open);
+  });
+  nav.addEventListener("click",e=>{
+    if(e.target.closest("a")){
+      toggle.setAttribute("aria-expanded","false");
+      header.classList.remove("nav-open");
+    }
+  });
+}
+
+function setupCatalogue(){
+  ["region","goal","kind"].forEach(id=>{const el=$(id); if(el) el.addEventListener("change",renderCatalogue);});
+  const cards=$("cards");
+  if(cards) cards.addEventListener("click",e=>{const b=e.target.closest("[data-route]"); if(b) showRoute(b.dataset.route);});
+  renderCatalogue();
+}
+
+function setupBrief(){
+  const form=$("brief-form");
+  if(!form) return;
+  form.addEventListener("submit",e=>{
+    e.preventDefault();
+    const data=collectBrief();
+    const error=validateBrief(data);
+    $("brief-error").textContent=error;
+    if(error){
+      currentText="";
+      $("brief-sheet").innerHTML='<p class="kicker">Черновик для печати</p><h3>Бриф ещё не сформирован</h3><p class="empty-brief">Исправьте корпоративные поля слева. Предыдущий черновик скрыт, пока форма не пройдёт проверку.</p>';
+      return;
+    }
+    renderBrief(data);
+    $("brief-sheet").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+  });
+  form.addEventListener("reset",()=>{
+    currentText="";
+    $("brief-error").textContent="";
+    $("brief-sheet").innerHTML='<p class="kicker">Черновик для печати</p><h3>Бриф ещё не сформирован</h3><p class="empty-brief">Заполните корпоративные поля слева. Документ появится здесь и останется только на этом устройстве.</p>';
+  });
+  addEventListener("afterprint",()=>document.body.classList.remove("print-brief"));
+}
+
+setupNav();
+setupCatalogue();
+setupBrief();
