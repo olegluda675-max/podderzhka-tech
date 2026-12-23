@@ -113,7 +113,7 @@ h3{font-size:1.45rem;color:var(--forest)}
 .folio-foot{margin:18px 0 0;padding-top:14px;border-top:1px solid rgba(181,148,91,.28);font-size:.86rem;color:#E7D7B4}
 
 .status-band{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:0;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:0;
   border-top:1px solid var(--line);border-bottom:1px solid var(--line);
   background:rgba(255,253,248,.55);
 }
