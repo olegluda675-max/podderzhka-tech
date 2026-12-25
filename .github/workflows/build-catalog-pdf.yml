@@ -1,0 +1,67 @@
+name: Сборка PDF-каталога мер поддержки СФПП
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "catalog.html"
+      - "assets/fonts/**"
+      - ".github/workflows/build-catalog-pdf.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Сгенерировать PDF из catalog.html через Chromium
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/http.log 2>&1 &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID 2>/dev/null || true" EXIT
+          sleep 1
+          CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser || true)
+          if [ -z "$CHROME" ]; then
+            echo "Chrome not found, installing chromium via playwright"
+            npx --yes playwright@1.49.0 install chromium
+            node -e '
+              const { chromium } = require("playwright");
+              (async () => {
+                const browser = await chromium.launch();
+                const page = await browser.newPage();
+                await page.goto("http://127.0.0.1:8765/catalog.html", { waitUntil: "networkidle" });
+                await page.evaluate(() => document.fonts.ready);
+                await page.pdf({
+                  path: "assets/sfpp-podderzhka-catalog-2026.pdf",
+                  format: "A4",
+                  printBackground: true,
+                  preferCSSPageSize: true
+                });
+                await browser.close();
+              })();
+            '
+          else
+            "$CHROME" --headless=new --no-sandbox --disable-gpu               --run-all-compositor-stages-before-draw               --no-pdf-header-footer               --print-to-pdf=assets/sfpp-podderzhka-catalog-2026.pdf               "http://127.0.0.1:8765/catalog.html"
+          fi
+          ls -lh assets/sfpp-podderzhka-catalog-2026.pdf
+          test -s assets/sfpp-podderzhka-catalog-2026.pdf
+
+      - name: Сохранить PDF в репозиторий
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/sfpp-podderzhka-catalog-2026.pdf
+          if git diff --cached --quiet; then
+            echo "PDF unchanged"
+          else
+            git commit -m "Автосборка PDF-каталога мер поддержки СФПП (декабрь 2026)"
+            git push origin HEAD:main
+          fi
