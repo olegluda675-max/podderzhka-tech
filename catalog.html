@@ -480,6 +480,35 @@ table.reg-mini .num { text-align: right; font-weight: 600; color: var(--forest);
 @media print{.screen-toolbar{display:none !important}}
 @media screen{body{background:#E8E3D6} .cover,.page-body{max-width:210mm;margin:0 auto;box-shadow:0 8px 28px rgba(7,29,21,.16)} .cover{margin-top:18px}}
 
+
+.catalog-author a.om-mark {
+  display: block;
+  width: 100%;
+  max-width: 392px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  line-height: 0;
+  background: #11141a;
+  overflow: hidden;
+}
+.catalog-author .om-mark img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.catalog-author .om-mark:hover,
+.catalog-author .om-mark:focus {
+  outline: 2px solid #d59863;
+  outline-offset: 4px;
+}
+
+.catalog-author { display: flex; justify-content: center; padding: 24px 16px; margin-top: 24px; background: #071D15; }
+@media print { .catalog-author { display: none !important; } }
 </style>
 </head>
 <body>
@@ -2464,5 +2493,6 @@ table.reg-mini .num { text-align: right; font-weight: 600; color: var(--forest);
 </section>
 
 <script>document.getElementById('btn-print-catalog')?.addEventListener('click',function(){window.print();});</script>
+<footer class="catalog-author"><a class="om-mark" href="https://omoeducation.online/" rel="noopener noreferrer" aria-label="Персональный сайт Олега Омельченко"><img src="oleg-omelchenko.png" width="1001" height="321" alt="Олег Омельченко. Стратегия · Образование · Трансфер технологий"></a></footer>
 </body>
 </html>
