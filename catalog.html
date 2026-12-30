@@ -507,7 +507,7 @@ table.reg-mini .num { text-align: right; font-weight: 600; color: var(--forest);
   outline-offset: 4px;
 }
 
-.catalog-author { display: flex; justify-content: center; padding: 24px 16px; margin-top: 24px; background: #071D15; }
+.catalog-author { display: flex; justify-content: center; flex-direction: column; align-items: center; gap: 6px; color: #d7e3dc; font-size: max(12px,.75rem); line-height: 1.5; text-align: center; overflow-wrap: anywhere; padding: 24px 16px; margin-top: 24px; background: #071D15; }
 @media print { .catalog-author { display: none !important; } }
 </style>
 </head>
@@ -2493,6 +2493,6 @@ table.reg-mini .num { text-align: right; font-weight: 600; color: var(--forest);
 </section>
 
 <script>document.getElementById('btn-print-catalog')?.addEventListener('click',function(){window.print();});</script>
-<footer class="catalog-author"><a class="om-mark" href="https://omoeducation.online/" rel="noopener noreferrer" aria-label="Персональный сайт Олега Омельченко"><img src="oleg-omelchenko.png" width="1001" height="321" alt="Олег Омельченко. Стратегия · Образование · Трансфер технологий"></a></footer>
+<footer class="catalog-author"><a class="om-mark" href="https://omoeducation.online/" rel="noopener noreferrer" aria-label="Персональный сайт Олега Омельченко"><img src="oleg-omelchenko.png" width="1001" height="321" alt="Олег Омельченко. Стратегия · Образование · Трансфер технологий"></a><span class="deposit-ref">Депонирована редакция кода от 30.12.2026 · РЦИС № 1210-902-783</span></footer>
 </body>
 </html>
